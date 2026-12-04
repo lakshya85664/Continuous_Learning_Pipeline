@@ -1,0 +1,60 @@
+{
+  "batch_id": "CLAIMS-BATCH-001",
+  "data_type": "synthetic",
+  "feedback": [
+    {
+      "feedback_id": "FB-001",
+      "reviewer_id": "reviewer_001",
+      "case_id": "CASE-101",
+      "correction": "The claim requires the original purchase invoice.",
+      "training_consent": true,
+      "reviewer_verified": true,
+      "contains_sensitive_data": false
+    },
+    {
+      "feedback_id": "FB-002",
+      "reviewer_id": "reviewer_002",
+      "case_id": "CASE-102",
+      "correction": "The claim requires the original purchase invoice.",
+      "training_consent": true,
+      "reviewer_verified": true,
+      "contains_sensitive_data": false
+    },
+    {
+      "feedback_id": "FB-003",
+      "reviewer_id": "reviewer_001",
+      "case_id": "CASE-103",
+      "correction": "The claim requires the original purchase invoice.",
+      "training_consent": true,
+      "reviewer_verified": true,
+      "contains_sensitive_data": false
+    },
+    {
+      "feedback_id": "FB-004",
+      "reviewer_id": "reviewer_001",
+      "case_id": "CASE-104",
+      "correction": "Use the updated claim documentation checklist.",
+      "training_consent": false,
+      "reviewer_verified": true,
+      "contains_sensitive_data": false
+    },
+    {
+      "feedback_id": "FB-005",
+      "reviewer_id": "unknown_reviewer",
+      "case_id": "CASE-105",
+      "correction": "Use the updated claim documentation checklist.",
+      "training_consent": true,
+      "reviewer_verified": false,
+      "contains_sensitive_data": false
+    },
+    {
+      "feedback_id": "FB-006",
+      "reviewer_id": "reviewer_002",
+      "case_id": "CASE-106",
+      "correction": "Use the updated claim documentation checklist.",
+      "training_consent": true,
+      "reviewer_verified": true,
+      "contains_sensitive_data": true
+    }
+  ]
+}

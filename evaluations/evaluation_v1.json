@@ -1,0 +1,36 @@
+{
+  "dataset_version": 1,
+  "total_cases": 5,
+  "passed": 5,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "minimum_pass_rate": 0.8,
+  "metrics_pass": true,
+  "results": [
+    {
+      "case_id": "EVAL-001",
+      "passed": true,
+      "expected_correction": "The claim requires the original purchase invoice."
+    },
+    {
+      "case_id": "EVAL-002",
+      "passed": true,
+      "expected_correction": "The claim requires the original purchase invoice."
+    },
+    {
+      "case_id": "EVAL-003",
+      "passed": true,
+      "expected_correction": "The claim requires the original purchase invoice."
+    },
+    {
+      "case_id": "EVAL-004",
+      "passed": true,
+      "expected_correction": "The claim requires the original purchase invoice."
+    },
+    {
+      "case_id": "EVAL-005",
+      "passed": true,
+      "expected_correction": "The claim requires the original purchase invoice."
+    }
+  ]
+}

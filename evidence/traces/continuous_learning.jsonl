@@ -1,0 +1,6 @@
+{"event": "feedback_intake_completed", "timestamp": "2026-12-04T12:07:15.513593+00:00", "details": {"received": 6, "eligible": 3, "held": 3}}
+{"event": "offline_evaluation_completed", "timestamp": "2026-12-04T12:07:15.526422+00:00", "details": {"dataset_version": 2, "pass_rate": 1.0, "metrics_pass": true}}
+{"event": "human_approval_requested", "timestamp": "2026-12-04T12:07:15.526827+00:00", "details": {"dataset_version": 2, "status": "awaiting_human_approval"}}
+{"event": "human_approval_recorded", "timestamp": "2026-12-04T12:07:15.527144+00:00", "details": {"dataset_version": 2, "reviewer_id": "policy_owner", "decision": "approve"}}
+{"event": "dataset_staged", "timestamp": "2026-12-04T12:07:15.527864+00:00", "details": {"dataset_version": 2, "status": "staged"}}
+{"event": "dataset_activated", "timestamp": "2026-12-04T12:07:15.528658+00:00", "details": {"dataset_version": 2, "status": "active"}}

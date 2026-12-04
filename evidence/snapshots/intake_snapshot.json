@@ -1,0 +1,25 @@
+{
+  "batch_id": "CLAIMS-BATCH-001",
+  "received": 6,
+  "eligible_count": 3,
+  "held_count": 3,
+  "eligible_ids": [
+    "FB-001",
+    "FB-002",
+    "FB-003"
+  ],
+  "held": [
+    {
+      "feedback_id": "FB-004",
+      "reason": "Training consent was not granted"
+    },
+    {
+      "feedback_id": "FB-005",
+      "reason": "Reviewer verification flag is not valid"
+    },
+    {
+      "feedback_id": "FB-006",
+      "reason": "Sensitive data detected or flag is invalid"
+    }
+  ]
+}

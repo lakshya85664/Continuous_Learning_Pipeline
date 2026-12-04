@@ -1,0 +1,29 @@
+{
+  "dataset_version": 2,
+  "approval": {
+    "dataset_version": 2,
+    "reviewer_id": "policy_owner",
+    "decision": "approve",
+    "reason": "Synthetic evidence run: approved after offline evaluation.",
+    "authorized": true,
+    "request_fingerprint": "a010280c67f24dfd38d5e16c5edb6e52f1a4a46145593c8d7d743837ba1cfb07",
+    "reviewed_at": "2026-12-04T12:07:15.527048+00:00"
+  },
+  "staged_release": {
+    "dataset_version": 2,
+    "evaluation_pass_rate": 1.0,
+    "reviewer_id": "policy_owner",
+    "approval_fingerprint": "a010280c67f24dfd38d5e16c5edb6e52f1a4a46145593c8d7d743837ba1cfb07",
+    "status": "active",
+    "previous_active_version": null
+  },
+  "active_release": {
+    "dataset_version": 2,
+    "evaluation_pass_rate": 1.0,
+    "reviewer_id": "policy_owner",
+    "approval_fingerprint": "a010280c67f24dfd38d5e16c5edb6e52f1a4a46145593c8d7d743837ba1cfb07",
+    "status": "active",
+    "previous_active_version": null
+  },
+  "active_version": 2
+}

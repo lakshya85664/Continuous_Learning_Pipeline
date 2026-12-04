@@ -1,0 +1,8 @@
+{
+  "rollback_enabled": true,
+  "require_human_approval": true,
+  "require_passing_evaluation": true,
+  "preserve_previous_active_version": true,
+  "staged_release_only": true,
+  "automatic_production_deployment": false
+}

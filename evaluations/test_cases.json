@@ -1,0 +1,22 @@
+[
+  {
+    "case_id": "EVAL-001",
+    "expected_correction": "The claim requires the original purchase invoice."
+  },
+  {
+    "case_id": "EVAL-002",
+    "expected_correction": "The claim requires the original purchase invoice."
+  },
+  {
+    "case_id": "EVAL-003",
+    "expected_correction": "The claim requires the original purchase invoice."
+  },
+  {
+    "case_id": "EVAL-004",
+    "expected_correction": "The claim requires the original purchase invoice."
+  },
+  {
+    "case_id": "EVAL-005",
+    "expected_correction": "The claim requires the original purchase invoice."
+  }
+]
